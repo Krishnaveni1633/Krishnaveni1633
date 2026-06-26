@@ -1,4 +1,4 @@
-# Hi there, I'm Krishna Veni 👋
+# Hi there, I'm KrishnaVeni 👋
 
 💻 B.Tech Computer Science Student
 
