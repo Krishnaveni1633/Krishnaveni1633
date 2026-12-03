@@ -5,7 +5,6 @@
 🌱 Currently learning:
 - Python
 - Data Structures & Algorithms
-- MERN Stack
 - Cloud Computing
 
 🚀 Building projects, improving my coding skills, and contributing to open source.
