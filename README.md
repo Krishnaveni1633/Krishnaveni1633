@@ -58,19 +58,16 @@ I believe every small experiment is a step towards becoming a better developer.
 
 A few things I've worked on:
 
-**1. PharmaCare AI**
-- Hospital management system.
-- Focused on inventory management, expiry tracking and AI-powered features.
 
-**2. Food Recognition & Calorie Estimation**
+**1. Food Recognition & Calorie Estimation**
 - Exploring food recognition using AI and machine learning.
 - Focused on identifying food and estimating calories.
 
-**3. AI Helpdesk**
+**2. AI Helpdesk**
 - Exploring AI-powered helpdesk solutions.
 - Learning backend development and AI integration.
 
-**4. GitPractice**
+**3. GitPractice**
 - My space for practising Python and improving coding logic.
 
   ---
