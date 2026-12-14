@@ -81,3 +81,22 @@ A few things I've worked on:
   <img src="https://github-readme-stats.vercel.app/api?username=Krishnaveni1633&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnaveni1633&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
+
+---
+
+### `connect_with_me` 🌐
+
+<p align="left">
+  <a href="www.linkedin.com/in/krishnaveni-p-">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:krishnapillai501@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning something new, one commit at a time. 🌱</i>
+</p>
