@@ -72,3 +72,12 @@ A few things I've worked on:
 
 **4. GitPractice**
 - My space for practising Python and improving coding logic.
+
+  ---
+
+### `my_github_activity` 📊
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Krishnaveni1633&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnaveni1633&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
