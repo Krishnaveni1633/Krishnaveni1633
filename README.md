@@ -1,82 +1,14 @@
-<h1 align="center">Krishnaveni</h1>
+# Hi there, I'm KrishnaVeni 👋
 
-<p align="center">
-  <i>Exploring technology, solving problems, and building something new every day.</i>
-</p>
+💻 B.Tech Computer Science Student
 
-<p align="center">
-  Computer Science Engineering Student
-</p>
-
----
-
-### `whoami` 👩‍💻
-
-I'm a Computer Science student exploring the world of software development.
-
-Currently, I'm spending my time:
-
-- Strengthening my Python programming and problem-solving skills.
-- Exploring Artificial Intelligence and real-world applications.
-- Understanding how software systems work.
-- Building projects and documenting what I learn.
-- Exploring Cloud Computing.
-
-I believe every small experiment is a step towards becoming a better developer.
-
----
-
-### `tools_of_my_trade` 🛠️
-
-**Programming**
+🌱 Currently learning:
 - Python
-- Java
-
-**Web Development**
-- HTML
-- CSS
-- JavaScript
-- React
-- Next.js
-
-**Backend & APIs**
-- FastAPI
-- Node.js
-
-**Developer Tools**
-- Git
-- GitHub
-- VS Code
-
-**Exploring**
-- Artificial Intelligence
+- Data Structures & Algorithms
 - Cloud Computing
 
-  ---
+🚀 Building projects, improving my coding skills, and contributing to open source.
 
+📫 Reach me: krishnapillai501@gmail.com
 
-### `my_github_activity` 📊
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Krishnaveni1633&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnaveni1633&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
----
-
-### `connect_with_me` 🌐
-
-<p align="left">
-  <a href="www.linkedin.com/in/krishnaveni-p-">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:krishnapillai501@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Learning something new, one commit at a time. 🌱</i>
-</p>
+⭐ Thanks for visiting my profile!
