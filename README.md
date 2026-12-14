@@ -54,23 +54,6 @@ I believe every small experiment is a step towards becoming a better developer.
 
   ---
 
-### `projects_in_action` 🚀
-
-A few things I've worked on:
-
-
-**1. Food Recognition & Calorie Estimation**
-- Exploring food recognition using AI and machine learning.
-- Focused on identifying food and estimating calories.
-
-**2. AI Helpdesk**
-- Exploring AI-powered helpdesk solutions.
-- Learning backend development and AI integration.
-
-**3. GitPractice**
-- My space for practising Python and improving coding logic.
-
-  ---
 
 ### `my_github_activity` 📊
 
